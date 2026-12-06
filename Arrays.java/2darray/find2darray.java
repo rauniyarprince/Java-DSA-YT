@@ -7,6 +7,7 @@ public class find2darray{
         min[0] = arr [i];
       }
       System.out.println(min[i]);
+      System.out.println(arr[i]);
     }
   }
 }
