@@ -3,11 +3,15 @@ public class array_find_min {
     int sum = 0;
     int size = arr.length ;
     for(int i:arr){
-      sum += arr[i] ;
+      sum += i ;
     }
-   double avg = sum /size ;
+   double avg = (double)sum/size ;
     return avg ;
 
+  }
+  public static void main(String[] args) {
+    int brr[] = {8,9,6,9,7} ;
+      System.out.println("average of " + average(brr));
   }
 
 }
