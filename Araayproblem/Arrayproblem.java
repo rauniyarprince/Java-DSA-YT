@@ -11,6 +11,5 @@ public class Arrayproblem{
   static void main(){
 int [] arr = {2,4,1,3} ;
 System.out.println(getaverage(arr));
-
-  }
+  } 
 }
