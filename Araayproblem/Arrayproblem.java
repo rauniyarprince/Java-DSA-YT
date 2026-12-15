@@ -1,6 +1,6 @@
 public class Arrayproblem{
   static double getaverage(int[] arr){
-    int sum = 0;
+    double sum = 0;
     for(int i:arr){
       sum +=i;
     }
